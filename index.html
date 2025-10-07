@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Safety and Performance: Your Guide to Brake Service and Engine Diagnostics</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Reset and Base Styles */
+        :root {
+            --primary-color: #1f4e79; /* Steel Blue for professionalism */
+            --text-color: #1a1a1a;
+            --link-color: #0000EE; /* Required blue hyperlink color */
+            --bg-color: #f7f7f7;
+            --max-width: 1200px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        /* Fixed Header (Logo and Nav) */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .logo img {
+            height: 40px; 
+            width: auto;
+        }
+
+        .nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover {
+            color: var(--link-color);
+        }
+
+        /* Main Content Area */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 6rem 1.5rem 3rem; /* Add padding to clear the fixed header */
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color); 
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #555;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+        /* Lists */
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        ul li {
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--primary-color);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Hyperlinks */
+        a {
+            color: var(--link-color); /* Required blue hyperlink color */
+            text-decoration: underline;
+            font-weight: 600;
+        }
+        
+        /* Bolding inside content using strong (optional styling) */
+        strong {
+            font-weight: 600;
+        }
+
+
+        /* Embeds Section */
+        .embed-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .map-embed, .video-embed {
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-embed iframe, .video-embed iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+
+        .responsive-iframe {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+        }
+        
+        .responsive-iframe iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .blogspot-embed iframe {
+            width: 100%;
+            height: 600px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Call to Action */
+        .cta-box {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .cta-box p {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .cta-link {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: background-color 0.3s;
+        }
+
+        .cta-link:hover {
+            background-color: #1a3c5a;
+            text-decoration: none;
+        }
+        
+        /* Footer/Final Question */
+        .footer-question {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-top: 3rem;
+            padding-bottom: 3rem;
+            font-style: italic;
+        }
+
+        /* Responsive Adjustments */
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 3.5rem;
+            }
+            .embed-grid {
+                grid-template-columns: 1fr 1fr; 
+            }
+            .nav a {
+                margin-left: 2.5rem;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+
+    <!-- Fixed Header and Navigation -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="https://cdn.prod.website-files.com/640d8633890e1e2800338eb6/647718b21ca155824e1873dc_logo%20jpeg-p-500.jpg" alt="United Auto Service Logo">
+            </div>
+            <nav class="nav">
+                <a href="#diagnostics">Diagnostics</a>
+                <a href="#maintenance">Services</a>
+                <a href="#location">Location</a>
+                <a href="tel:6154319020">Call Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Article Title and Introduction (Cleaned up content) -->
+        <h1>Mastering Safety and Performance: Your Guide to Brake Service and Engine Diagnostics</h1>
+
+        <p>You demand peak performance and absolute safety from your vehicle. At United Auto Service in Hendersonville, TN, we meet that demand with truly exceptional Car Repair Service. We offer a luxury level of care combined with a commitment to providing Affordable Auto Service. When you choose us for your routine Car Maintenance Service, you partner with an **<a href="https://www.google.com/maps?cid=9580263344175753625" style="color: #0000EE; text-decoration: underline;"><b>Experienced Auto Repair</b></a>** team dedicated to diagnosing issues right the first time, ensuring your peace of mind on every drive.</p>
+
+        <h2 id="diagnostics">Stop Guessing: Embrace Precision Engine Diagnostics</h2>
+        <p>A flashing warning light is frustrating, but guesswork from your mechanic is worse. We elevate the standard of Auto Repair by making expert Engine Diagnostics the cornerstone of our process. We use cutting-edge technology to communicate directly with your vehicle’s systems, accurately identifying the root cause of every issue.</p>
+
+        <ul>
+            <li>Our thorough Car Diagnostic Service eliminates expensive trial-and-error repairs.</li>
+            <li>You receive a clear, actionable report detailing exactly what the repair requires before any tool touches your car.</li>
+            <li>We quickly resolve complex issues within your engine, ensuring optimized performance and reliability.</li>
+            <li>This level of diagnostic precision is what separates high-quality Auto Service from the average repair shop.</li>
+        </ul>
+        
+        <h2 id="maintenance">Comprehensive Vehicle Care You Can Trust</h2>
+        <p>From essential fluid changes to critical system repairs, we offer complete Car Maintenance and Auto Service. Our ASE-certified technicians handle everything your vehicle needs to run flawlessly.</p>
+        
+        <h3>Safety First: Critical Brake Service</h3>
+        <p>Your ability to stop safely is non-negotiable. Don't compromise your security; address brake wear immediately. We provide comprehensive **<a href="#brakes" style="color: #0000EE; text-decoration: underline;"><b>Brake Service</b></a>** to keep your stopping power responsive and reliable. Trust our experts to handle:</p>
+        <ul>
+            <li>Rotor and pad replacement using high-quality components.</li>
+            <li>Brake fluid flushes and system inspections.</li>
+            <li>Diagnosis of strange noises or vibrations during braking.</li>
+        </ul>
+
+        <h3>Drivetrain and Power Services</h3>
+        <ul>
+            <li>Transmission Repair Service & Transmission Maintenance: We protect your vehicle’s most complex system. Whether you need proactive fluid service or a major repair, we restore your smooth shifting performance.</li>
+            <li>Oil Change: Regular Oil Change service is the simplest way to extend your engine’s lifespan and maintain its efficiency. We conduct a detailed multi-point inspection with every service.</li>
+            <li>Car Electrical System Service: We expertly trace and repair electrical issues, including complex sensor faults and wiring problems, ensuring all vehicle features function optimally.</li>
+        </ul>
+        
+        <h3>Comfort and Climate Control</h3>
+        <p>Don’t suffer through the Tennessee heat. We specialize in complete climate control solutions:</p>
+        <ul>
+            <li>Car AC Service and Car AC Maintenance for optimal cooling efficiency.</li>
+            <li>Rapid, expert Car AC Repair to fix leaks, compressor failures, and any system fault.</li>
+        </ul>
+
+        <!-- YouTube Video Section -->
+        <h2>See the United Auto Service Difference</h2>
+        <p>We invite you to watch these videos to see the level of care and expertise we bring to our Car Repair Service.</p>
+
+        <div class="embed-grid">
+            <div class="video-embed">
+                <div class="responsive-iframe">
+                    <!-- YouTube 1: United Auto Service Diagnostics -->
+                    <iframe src="https://www.youtube.com/embed/1Sm2mVLnOy4" title="VIDEO 1 - Engine Diagnostics Process" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            <div class="video-embed">
+                <div class="responsive-iframe">
+                    <!-- YouTube 2: United Auto Service Service Overview -->
+                    <iframe src="https://www.youtube.com/embed/7eKHeoqDTSY" title="VIDEO 2 - General Auto Service Overview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="location">Your Trusted Auto Repair Partner in Hendersonville, TN</h2>
+        <p>Searching for reliable Auto Repair? You will find our facility at 891a W Main St, Hendersonville, TN 37075. We have built our reputation on trust and quality, making us the premier choice for all your vehicle needs. We handle your vehicle with the same detail you would expect from a luxury dealership, but with the transparency and cost-effectiveness of an independent shop. Visit our website for more information on our **<a href="https://www.unitedautoservice.us/" style="color: #0000EE; text-decoration: underline;"><b>Engine Diagnostics</b></a>** and full suite of Auto Service options.</p>
+
+        <!-- Google Map Embed -->
+        <h3 class="location-heading">Our Location</h3>
+        <div class="map-embed">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3575.426337537648!2d-86.6480297!3d36.303292299999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x886447804b0ae119%3A0x84f3eec0cc4aa999!2sUnited%20Auto%20Service!5e1!3m2!1sen!2s!4v1759804691961!5m2!1sen!2s" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <!-- Blogspot Embed -->
+        <h2>Latest Industry Insights</h2>
+        <div class="blogspot-embed">
+            <iframe src="https://unitedautoservicetntn.blogspot.com/p/home.html" width="100%" height="600" frameborder="0"></iframe>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="cta-box">
+            <p>Ready to secure dependable Car Maintenance Service and a truly Affordable Auto Service experience? Don't wait until a small issue becomes a costly repair.</p>
+            <a href="tel:6154319020" class="cta-link">Call United Auto Service Now: 615-431-9020</a>
+        </div>
+
+        <!-- Final Powerful Question -->
+        <p class="footer-question">When your safety and your investment are on the line, why settle for anything less than Experienced Auto Repair?</p>
+
+    </main>
+</body>
+</html>
